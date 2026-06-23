@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CTP — Construction Traditionnelle Périgourdine | Charpente, Couverture, Zinguerie, Bardage à Montignac-Lascaux</title>
+<meta name="description" content="SARL CTP, charpentier-couvreur en Dordogne depuis 2006. Charpente traditionnelle, couverture ardoise, zinguerie et bardage bois à Montignac-Lascaux et en Périgord. Devis gratuit.">
+<meta name="keywords" content="charpentier Dordogne, couvreur Périgord, charpente traditionnelle, zinguerie Montignac-Lascaux, bardage bois, SARL CTP">
+<link rel="canonical" href="https://www.sarlctp.fr/">
+<meta property="og:title" content="CTP — Construction Traditionnelle Périgourdine">
+<meta property="og:description" content="Charpente, couverture, zinguerie et bardage. Savoir-faire artisanal en Dordogne depuis 2006.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "SARL CTP - Construction Traditionnelle Périgourdine",
+  "image": "",
+  "telephone": "+33618443220",
+  "email": "sarlctp24@outlook.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8 avenue de la Gare",
+    "postalCode": "24290",
+    "addressLocality": "Montignac-Lascaux",
+    "addressRegion": "Dordogne",
+    "addressCountry": "FR"
+  },
+  "areaServed": "Dordogne, Périgord",
+  "foundingDate": "2014-03-22",
+  "openingHours": "Mo-Fr 08:00-19:00"
+}
+</script>
+<style>
+:root{
+  --ink:#211a14;
+  --ink-soft:#3a2f25;
+  --parchment:#f3ecdf;
+  --parchment-deep:#ece2cd;
+  --card:#fbf7ee;
+  --oak:#8a5a34;
+  --oak-light:#b07f51;
+  --copper:#b1582c;
+  --copper-dark:#8f4220;
+  --slate:#4b545a;
+  --slate-light:#6d7780;
+  --line:rgba(33,26,20,0.12);
+  --max:1180px;
+  font-size:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  color:var(--ink);
+  background:var(--parchment);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-0.01em;color:var(--ink);}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;
+  font-weight:700;color:var(--copper-dark);
+  margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--copper);display:inline-block;}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 28px;border-radius:3px;
+  font-weight:600;font-size:0.95rem;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
+  font-family:'Inter',sans-serif;
+}
+.btn-copper{background:var(--copper);color:#fff;box-shadow:0 8px 20px -8px rgba(177,88,44,0.6);}
+.btn-copper:hover{background:var(--copper-dark);transform:translateY(-2px);}
+.btn-outline{border-color:rgba(255,255,255,0.5);color:#fff;background:transparent;}
+.btn-outline:hover{background:rgba(255,255,255,0.12);border-color:#fff;}
+.btn-outline-dark{border-color:var(--ink);color:var(--ink);background:transparent;}
+.btn-outline-dark:hover{background:var(--ink);color:#fff;}
+
+/* ---------- NAV ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(33,26,20,0.0);
+  transition:background .35s ease, box-shadow .35s ease, padding .35s ease;
+  padding:22px 0;
+}
+header.scrolled{
+  background:rgba(243,236,223,0.92);
+  backdrop-filter:blur(10px);
+  box-shadow:0 6px 24px -12px rgba(33,26,20,0.25);
+  padding:12px 0;
+}
+nav{display:flex;align-items:center;justify-content:space-between;}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-family:'Fraunces',serif;font-weight:700;font-size:1.25rem;
+  color:#fff;transition:color .35s ease;
+}
+header.scrolled .logo{color:var(--ink);}
+.logo small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:0.58rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--oak-light);}
+.logo svg{width:34px;height:34px;flex-shrink:0;}
+.navlinks{display:flex;gap:34px;align-items:center;}
+.navlinks a{
+  font-size:0.9rem;font-weight:600;color:rgba(255,255,255,0.85);
+  position:relative;padding:4px 0;transition:color .3s ease;
+}
+header.scrolled .navlinks a{color:var(--ink-soft);}
+.navlinks a::after{
+  content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;background:var(--copper);
+  transition:width .3s ease;
+}
+.navlinks a:hover::after{width:100%;}
+.nav-cta{display:flex;align-items:center;gap:18px;}
+.nav-cta .btn{padding:11px 22px;font-size:0.85rem;}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;}
+.burger span{width:26px;height:2px;background:#fff;transition:.3s;}
+header.scrolled .burger span{background:var(--ink);}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 10%, rgba(177,88,44,0.18), transparent 60%),
+    linear-gradient(180deg, rgba(33,26,20,0.65), rgba(20,16,12,0.88)),
+    repeating-linear-gradient(100deg, #2b2118 0px, #2b2118 2px, #241c14 2px, #241c14 90px);
+  overflow:hidden;
+}
+.hero .grain{
+  position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(95deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 6px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr 0.85fr;gap:50px;
+  align-items:center;width:100%;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.18);
+  border-radius:30px;padding:8px 18px;font-size:0.78rem;color:#e9dfc9;
+  margin-bottom:28px;letter-spacing:0.02em;
+}
+.hero-tag b{color:var(--oak-light);}
+.hero h1{
+  font-size:clamp(2.6rem,5vw,4.4rem);line-height:1.04;color:#fbf7ee;
+  margin-bottom:24px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--oak-light);
+  background:linear-gradient(180deg, transparent 62%, rgba(177,88,44,0.35) 62%);
+}
+.hero p.lead{
+  color:rgba(251,247,238,0.78);font-size:1.08rem;max-width:520px;margin-bottom:36px;
+}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:54px;}
+.hero-stats{display:grid;grid-template-columns:repeat(4,auto);gap:34px;}
+.hero-stats div b{display:block;font-family:'Fraunces',serif;font-size:1.9rem;color:#fbf7ee;font-weight:700;}
+.hero-stats div span{font-size:0.75rem;color:rgba(251,247,238,0.6);letter-spacing:0.03em;}
+
+/* signature joint diagram */
+.joint-wrap{position:relative;display:flex;justify-content:center;align-items:center;}
+.joint-card{
+  background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);
+  border-radius:6px;padding:30px;backdrop-filter:blur(6px);
+}
+.joint-card svg{width:100%;height:auto;display:block;}
+.joint-label{
+  margin-top:16px;text-align:center;color:rgba(251,247,238,0.55);
+  font-size:0.74rem;letter-spacing:0.12em;text-transform:uppercase;
+}
+.joint-card .tenon{
+  transform-origin:left center;
+  animation:slideTenon 2.6s ease-in-out infinite;
+}
+@keyframes slideTenon{
+  0%,18%{transform:translateX(-46px);}
+  45%,75%{transform:translateX(0);}
+  100%{transform:translateX(-46px);}
+}
+@media (prefers-reduced-motion: reduce){
+  .joint-card .tenon{animation:none;transform:translateX(0);}
+}
+
+/* ---------- SECTION GENERIC ---------- */
+section{padding:108px 0;position:relative;}
+.section-head{max-width:680px;margin-bottom:64px;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+.section-head h2{font-size:clamp(1.9rem,3.2vw,2.7rem);}
+.section-head p{color:var(--ink-soft);opacity:0.78;font-size:1.05rem;margin-top:14px;}
+
+/* ---------- CHIFFRES ---------- */
+.stats-band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{padding:44px 20px;text-align:center;border-right:1px solid var(--line);}
+.stat-item:last-child{border-right:none;}
+.stat-item b{display:block;font-family:'Fraunces',serif;font-size:2.6rem;color:var(--copper);font-weight:700;}
+.stat-item span{font-size:0.85rem;color:var(--ink-soft);}
+
+/* ---------- POURQUOI ---------- */
+.why{display:grid;grid-template-columns:0.85fr 1.15fr;gap:60px;align-items:start;}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.why-card{
+  background:var(--card);border:1px solid var(--line);border-radius:6px;
+  padding:30px 26px;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.why-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px -20px rgba(33,26,20,0.25);border-color:var(--oak-light);}
+.why-card .ic{width:38px;height:38px;margin-bottom:18px;color:var(--copper);}
+.why-card h4{font-size:1.05rem;margin-bottom:8px;font-weight:600;}
+.why-card p{font-size:0.92rem;color:var(--ink-soft);opacity:0.85;}
+
+/* ---------- SERVICES ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.service-card{
+  background:var(--ink);color:#fbf7ee;border-radius:8px;overflow:hidden;
+  position:relative;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:30px 26px;transition:transform .35s ease;
+}
+.service-card::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(20,16,12,0.15) 0%, rgba(20,16,12,0.55) 55%, rgba(20,16,12,0.92) 100%);
+  opacity:1;
+}
+.service-card:nth-child(1){background-image:url('https://images.unsplash.com/photo-1563874093519-ca5eda5cd776?auto=format&fit=crop&w=900&q=70');background-size:cover;background-position:center;}
+.service-card:nth-child(2){background-image:url('https://images.unsplash.com/photo-1767544050173-e0101f579932?auto=format&fit=crop&w=900&q=70');background-size:cover;background-position:center;}
+.service-card:nth-child(3){background-image:url('https://images.unsplash.com/photo-1677945451878-de79f98149c9?auto=format&fit=crop&w=900&q=70');background-size:cover;background-position:center;}
+.service-card:nth-child(4){background-image:url('https://images.unsplash.com/photo-1758239652314-b68992ea55bc?auto=format&fit=crop&w=900&q=70');background-size:cover;background-position:center;}
+.service-card:hover{transform:translateY(-8px);}
+.service-num{
+  position:relative;z-index:1;font-family:'Fraunces',serif;font-size:0.85rem;color:rgba(255,255,255,0.55);
+  margin-bottom:auto;
+}
+.service-card h3{position:relative;z-index:1;color:#fff;font-size:1.4rem;margin-bottom:10px;}
+.service-card p{position:relative;z-index:1;font-size:0.88rem;color:rgba(255,255,255,0.72);margin-bottom:16px;}
+.service-card a{position:relative;z-index:1;font-size:0.82rem;font-weight:700;color:var(--oak-light);display:inline-flex;align-items:center;gap:6px;}
+.service-card a svg{width:14px;height:14px;transition:transform .3s ease;}
+.service-card:hover a svg{transform:translateX(4px);}
+
+/* ---------- PROCESS ---------- */
+.process{background:var(--ink);color:#fbf7ee;}
+.process .section-head h2,.process .section-head p{color:#fbf7ee;}
+.process .section-head p{opacity:0.65;}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:20px;}
+.timeline::before{
+  content:"";position:absolute;top:26px;left:0;right:0;height:1px;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,0.2) 8%, rgba(255,255,255,0.2) 92%, transparent);
+}
+.tl-item{position:relative;padding-top:64px;}
+.tl-dot{
+  position:absolute;top:0;left:0;width:52px;height:52px;border-radius:50%;
+  background:var(--copper);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;
+  box-shadow:0 0 0 6px var(--ink);
+}
+.tl-item h4{color:#fbf7ee;font-size:1.1rem;margin-bottom:10px;}
+.tl-item p{font-size:0.9rem;color:rgba(251,247,238,0.62);}
+
+/* ---------- REALISATIONS ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,180px);gap:14px;}
+.gallery .g-item{border-radius:6px;position:relative;overflow:hidden;}
+.gallery .g-item span{
+  position:absolute;bottom:14px;left:14px;color:#fff;font-size:0.82rem;font-weight:600;
+  z-index:2;letter-spacing:0.02em;
+}
+.gallery .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.05) 45%,rgba(0,0,0,0.75) 100%);}
+.g1{grid-column:1/3;grid-row:1/3;background-image:url('https://images.unsplash.com/photo-1741916540147-9be1d2b20d32?auto=format&fit=crop&w=1200&q=70');background-size:cover;background-position:center;}
+.g2{background-image:url('https://images.unsplash.com/photo-1767544050173-e0101f579932?auto=format&fit=crop&w=800&q=70');background-size:cover;background-position:center;}
+.g3{background-image:url('https://images.unsplash.com/photo-1742845872716-6f6889c19aab?auto=format&fit=crop&w=800&q=70');background-size:cover;background-position:center;}
+.g4{background-image:url('https://images.unsplash.com/photo-1654531015087-8cc3d04d1b2d?auto=format&fit=crop&w=800&q=70');background-size:cover;background-position:center;}
+.g5{background-image:url('https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=800&q=70');background-size:cover;background-position:center;}
+
+/* ---------- AVIS ---------- */
+.avis{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.avis-grid{display:grid;grid-template-columns:0.7fr 1.3fr;gap:50px;align-items:center;}
+.avis-score{text-align:center;}
+.avis-score b{font-family:'Fraunces',serif;font-size:3.6rem;color:var(--copper);display:block;}
+.stars{color:var(--copper);font-size:1.2rem;letter-spacing:3px;margin:8px 0;}
+.avis-score span{font-size:0.85rem;color:var(--ink-soft);}
+.testi-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.testi-card{background:var(--ink);color:#fbf7ee;border-radius:6px;padding:26px;}
+.testi-card .stars{color:var(--oak-light);font-size:0.95rem;margin-bottom:12px;}
+.testi-card p{font-size:0.92rem;color:rgba(251,247,238,0.82);margin-bottom:16px;font-style:italic;}
+.testi-card .who{font-size:0.82rem;font-weight:700;color:var(--oak-light);}
+
+/* ---------- EQUIPE / VALEURS ---------- */
+.valeurs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.valeur-card{padding:36px 30px;border:1px solid var(--line);border-radius:6px;background:var(--card);}
+.valeur-card .vnum{font-family:'Fraunces',serif;color:var(--oak-light);font-size:0.85rem;margin-bottom:18px;letter-spacing:0.1em;}
+.valeur-card h4{font-size:1.2rem;margin-bottom:12px;}
+.valeur-card p{font-size:0.92rem;color:var(--ink-soft);opacity:0.85;}
+
+/* ---------- ZONE / CONTACT ---------- */
+.contact-band{
+  background:var(--ink);color:#fbf7ee;position:relative;overflow:hidden;
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.contact-info .eyebrow{color:var(--oak-light);}
+.contact-band h2{color:#fbf7ee;}
+.info-rows{margin-top:30px;display:grid;gap:18px;}
+.info-row{display:flex;align-items:flex-start;gap:16px;}
+.info-row .ic{width:22px;height:22px;color:var(--oak-light);flex-shrink:0;margin-top:2px;}
+.info-row b{display:block;font-size:0.95rem;color:#fbf7ee;}
+.info-row span{font-size:0.86rem;color:rgba(251,247,238,0.6);}
+.map-card{
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);
+  border-radius:8px;padding:6px;display:block;transition:border-color .3s ease, transform .3s ease;
+}
+.map-card:hover{border-color:var(--copper);transform:translateY(-3px);}
+.map-card:hover .map-cta{background:var(--copper-dark);}
+.map-fake{
+  height:340px;border-radius:6px;
+  background:
+    linear-gradient(rgba(33,26,20,0.0),rgba(33,26,20,0.35)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 38px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 38px),
+    #2c241b;
+  position:relative;
+}
+.map-pin{
+  position:absolute;top:48%;left:52%;width:18px;height:18px;border-radius:50%;
+  background:var(--copper);box-shadow:0 0 0 8px rgba(177,88,44,0.25);
+}
+.map-fake .pin-label{
+  position:absolute;top:38%;left:55%;background:#fff;color:var(--ink);font-size:0.74rem;font-weight:700;
+  padding:5px 10px;border-radius:4px;white-space:nowrap;
+}
+.map-cta{
+  position:absolute;bottom:16px;left:16px;right:16px;
+  background:var(--copper);color:#fff;font-size:0.84rem;font-weight:700;
+  padding:12px 16px;border-radius:5px;display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .25s ease;
+}
+.map-cta svg{width:16px;height:16px;}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:760px;margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;gap:20px;
+  padding:24px 0;cursor:pointer;font-weight:600;font-size:1.02rem;
+}
+.faq-q .plus{
+  width:24px;height:24px;flex-shrink:0;position:relative;
+}
+.faq-q .plus::before,.faq-q .plus::after{
+  content:"";position:absolute;background:var(--copper);transition:transform .3s ease;
+}
+.faq-q .plus::before{width:16px;height:2px;top:11px;left:4px;}
+.faq-q .plus::after{width:2px;height:16px;top:4px;left:11px;}
+.faq-item.open .plus::after{transform:rotate(90deg) scaleY(0);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding-bottom:22px;color:var(--ink-soft);font-size:0.94rem;opacity:0.85;max-width:640px;}
+
+/* ---------- CTA FINAL ---------- */
+.cta-final{
+  background:linear-gradient(135deg, var(--copper), var(--copper-dark));
+  color:#fff;border-radius:10px;padding:54px 50px;
+  display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;
+  margin-top:0;
+}
+.cta-final h2{color:#fff;font-size:1.9rem;}
+.cta-final p{color:rgba(255,255,255,0.85);margin-top:10px;}
+.cta-final .btn-outline{border-color:rgba(255,255,255,0.6);}
+
+/* ---------- FOOTER ---------- */
+footer{background:#181310;color:rgba(251,247,238,0.7);padding-top:70px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 0.8fr 0.8fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,0.08);}
+.footer-grid h5{color:#fbf7ee;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:18px;}
+.footer-grid ul{list-style:none;display:grid;gap:10px;}
+.footer-grid ul a{font-size:0.88rem;transition:color .25s ease;}
+.footer-grid ul a:hover{color:var(--oak-light);}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:0.78rem;color:rgba(251,247,238,0.4);flex-wrap:wrap;gap:10px;}
+.flogo{display:flex;align-items:center;gap:10px;color:#fbf7ee;font-family:'Fraunces',serif;font-weight:700;font-size:1.2rem;margin-bottom:16px;}
+
+/* ---------- FORM ---------- */
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:36px;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-grid .full{grid-column:1/3;}
+label{display:block;font-size:0.78rem;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px;}
+input,select,textarea{
+  width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:4px;
+  font-family:'Inter',sans-serif;font-size:0.92rem;background:#fff;color:var(--ink);
+  transition:border-color .25s ease;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper);}
+.form-foot{display:flex;align-items:center;justify-content:space-between;margin-top:22px;flex-wrap:wrap;gap:14px;}
+.devis-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:54px;align-items:flex-start;}
+.devis-side .badge-row{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap;}
+.badge-pill{display:flex;align-items:center;gap:8px;font-size:0.82rem;background:var(--card);border:1px solid var(--line);padding:9px 14px;border-radius:30px;}
+.badge-pill svg{width:16px;height:16px;color:var(--copper);}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .joint-wrap{order:-1;max-width:420px;}
+  .why{grid-template-columns:1fr;}
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .stat-item:nth-child(2){border-right:none;}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,160px);}
+  .g1{grid-column:1/3;grid-row:1/2;}
+  .avis-grid{grid-template-columns:1fr;}
+  .testi-row{grid-template-columns:1fr;}
+  .valeurs{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .devis-grid{grid-template-columns:1fr;}
+  .cta-final{grid-template-columns:1fr;text-align:left;}
+  .timeline{grid-template-columns:1fr 1fr;row-gap:40px;}
+  .timeline::before{display:none;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:720px){
+  .navlinks{display:none;}
+  .burger{display:flex;}
+  .nav-cta{gap:10px;}
+  .nav-cta a[href^="tel"]{display:none;}
+  .nav-cta .btn span.full{display:none;}
+  .nav-cta .btn{padding:11px 16px;font-size:0.82rem;}
+  .logo small{display:none;}
+  .hero{min-height:auto;padding-top:120px;padding-bottom:60px;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{justify-content:center;text-align:center;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:22px 18px;}
+  .joint-wrap{margin-bottom:10px;}
+  .joint-card{padding:18px;}
+  .why-list{grid-template-columns:1fr;}
+  .services-grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .stat-item{padding:30px 14px;border-right:none !important;border-bottom:1px solid var(--line);}
+  .stat-item:nth-child(2n){border-right:none;}
+  .gallery{grid-template-columns:1fr;grid-template-rows:none;}
+  .gallery .g-item{height:200px;}
+  .g1{grid-column:auto;grid-row:auto;}
+  .testi-row{grid-template-columns:1fr;}
+  .avis-score{margin-bottom:10px;}
+  .valeurs{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .devis-grid{grid-template-columns:1fr;}
+  .badge-row{gap:10px;}
+  .form-card{padding:24px;}
+  .form-grid{grid-template-columns:1fr;}
+  .form-grid .full{grid-column:1/2;}
+  .form-foot{flex-direction:column;align-items:stretch;}
+  .form-foot .btn{width:100%;justify-content:center;}
+  .timeline{grid-template-columns:1fr;}
+  .cta-final{grid-template-columns:1fr;text-align:center;padding:40px 26px;}
+  .cta-final div[style]{justify-content:center !important;}
+  .footer-grid{grid-template-columns:1fr;gap:30px;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;text-align:left;}
+  section{padding:64px 0;}
+  .section-head{margin-bottom:40px;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .hero h1{font-size:2.2rem;}
+  .wrap{padding:0 18px;}
+  .stats-grid{grid-template-columns:1fr;}
+  .stat-item{border-bottom:1px solid var(--line);}
+}
+
+/* mobile nav drawer */
+.mobile-drawer{
+  position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;
+  background:var(--ink);z-index:1100;padding:90px 32px 32px;
+  transition:right .4s ease;display:flex;flex-direction:column;gap:26px;
+}
+.mobile-drawer.open{right:0;}
+.mobile-drawer a{color:#fbf7ee;font-size:1.05rem;font-weight:600;}
+.mobile-drawer .btn{margin-top:10px;}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1050;opacity:0;pointer-events:none;transition:opacity .3s ease;}
+.scrim.show{opacity:1;pointer-events:auto;}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 4 L44 16 L44 44 L4 44 L4 16 Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M4 16 H44" stroke="currentColor" stroke-width="2.4"/>
+          <path d="M24 4 V16" stroke="currentColor" stroke-width="2.4"/>
+          <path d="M14 44 V26 H34 V44" stroke="currentColor" stroke-width="2.4"/>
+        </svg>
+        <span>CTP<small>Charpente Périgourdine</small></span>
+      </a>
+      <div class="navlinks">
+        <a href="#services">Charpente</a>
+        <a href="#services">Couverture</a>
+        <a href="#services">Zinguerie</a>
+        <a href="#services">Bardage</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="tel:0618443220" class="btn btn-outline-dark" style="border:none;padding:0;font-size:0.85rem;">06 18 44 32 20</a>
+        <a href="#devis" class="btn btn-copper"><span class="full">Demander un</span> devis</a>
+        <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<div class="mobile-drawer" id="drawer">
+  <a href="#services">Charpente</a>
+  <a href="#services">Couverture</a>
+  <a href="#services">Zinguerie</a>
+  <a href="#services">Bardage</a>
+  <a href="#realisations">Réalisations</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:0618443220" style="color:var(--oak-light);">📞 06 18 44 32 20</a>
+  <a href="#devis" class="btn btn-copper">Demander un devis</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="grain"></div>
+  <div class="wrap hero-inner">
+    <div>
+      <div class="hero-tag">Depuis <b>2006</b> en Périgord · Fondée en 2014</div>
+      <h1>L'assemblage<br>traditionnel.<br><em>À l'épreuve du temps.</em></h1>
+      <p class="lead">SARL CTP conçoit, taille et pose des charpentes, couvertures, zinguerie et bardages bois à Montignac-Lascaux. Tenon-mortise, mi-bois, embrèvement : des gestes anciens, une exécution exacte.</p>
+      <div class="hero-actions">
+        <a href="#devis" class="btn btn-copper">Demander une étude gratuite</a>
+        <a href="#realisations" class="btn btn-outline">Voir nos chantiers</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>2006</b><span>Premiers chantiers</span></div>
+        <div><b>4</b><span>Corps de métier</span></div>
+        <div><b>5/5</b><span>Avis clients</span></div>
+        <div><b>24</b><span>Dordogne</span></div>
+      </div>
+    </div>
+    <div class="joint-wrap reveal">
+      <div class="joint-card">
+        <svg viewBox="0 0 380 240" xmlns="http://www.w3.org/2000/svg">
+          <!-- mortise piece -->
+          <rect x="40" y="90" width="170" height="60" rx="2" fill="none" stroke="#caa97c" stroke-width="2"/>
+          <rect x="150" y="100" width="60" height="40" fill="none" stroke="#caa97c" stroke-width="2"/>
+          <line x1="40" y1="90" x2="40" y2="150" stroke="#caa97c" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+          <!-- tenon piece, animated -->
+          <g class="tenon">
+            <rect x="208" y="106" width="120" height="28" rx="1" fill="#b1582c" opacity="0.92"/>
+            <rect x="296" y="106" width="32" height="28" fill="#8f4220"/>
+          </g>
+          <!-- dowel / cheville -->
+          <line x1="172" y1="80" x2="172" y2="160" stroke="#e9dfc9" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+          <!-- labels -->
+          <text x="60" y="180" fill="#cbb893" font-family="Inter, sans-serif" font-size="11" letter-spacing="1">MORTAISE</text>
+          <text x="240" y="180" fill="#e3a585" font-family="Inter, sans-serif" font-size="11" letter-spacing="1">TENON</text>
+        </svg>
+        <div class="joint-label">Assemblage tenon &amp; mortaise — chevillage bois</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHIFFRES ============ -->
+<section class="stats-band" style="padding:0;">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-item"><b>2006</b><span>Expérience sur le terrain</span></div>
+      <div class="stat-item"><b>4</b><span>Métiers : charpente, couverture, zinguerie, bardage</span></div>
+      <div class="stat-item"><b>100%</b><span>Bois massif chêne, douglas, épicéa</span></div>
+      <div class="stat-item"><b>24290</b><span>Montignac-Lascaux, Dordogne</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POURQUOI ============ -->
+<section id="pourquoi">
+  <div class="wrap">
+    <div class="why">
+      <div class="reveal">
+        <div class="eyebrow">Notre engagement</div>
+        <h2>Le savoir-faire d'un compagnon, la rigueur d'un artisan.</h2>
+        <p style="margin-top:18px;color:var(--ink-soft);opacity:0.82;">Le dirigeant de CTP est titulaire du titre de l'Institut Européen de Formation des Compagnons du Tour de France. Chaque charpente est étudiée, taillée et assemblée selon des techniques transmises de génération en génération — pas de standardisation, du travail sur mesure.</p>
+        <a href="#contact" class="btn btn-outline-dark" style="margin-top:30px;">Échanger avec un compagnon</a>
+      </div>
+      <div class="why-list">
+        <div class="why-card reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12l9-9 9 9M5 10v10h14V10" /></svg>
+          <h4>Techniques traditionnelles</h4>
+          <p>Tenon-mortise, mi-bois, embrèvement, paume, chevillage : l'assemblage du bois sans dénaturer sa structure.</p>
+        </div>
+        <div class="why-card reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <h4>Compagnon du Tour de France</h4>
+          <p>Une formation d'excellence qui garantit la justesse de chaque coupe et de chaque assemblage.</p>
+        </div>
+        <div class="why-card reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V8l8-5 8 5v13M9 21V13h6v8"/></svg>
+          <h4>Essences sélectionnées</h4>
+          <p>Chêne, douglas, épicéa, lamellé-collé ou contre-collé — choisis selon l'ouvrage et le budget.</p>
+        </div>
+        <div class="why-card reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <h4>Depuis 2006</h4>
+          <p>Près de vingt ans de chantiers en Périgord : étanchéité durable et finitions exemplaires.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" style="background:var(--parchment-deep);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Nos métiers</div>
+      <h2>Quatre savoir-faire, une même exigence</h2>
+      <p>De la charpente au bardage, chaque chantier est conçu, étudié et exécuté en interne par notre équipe.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <h3>Charpente</h3>
+        <p>Conception et pose en chêne, douglas, épicéa ou lamellé-collé. Assemblages tenon-mortise, mi-bois, embrèvement, chevillage.</p>
+        <a href="#devis">Demander une étude <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <h3>Couverture</h3>
+        <p>Couverture en ardoise naturelle calibrée pour une étanchéité et une esthétique durables, fidèles au bâti périgourdin.</p>
+        <a href="#devis">Demander une étude <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <h3>Zinguerie</h3>
+        <p>Chenaux, gouttières, descentes, abergements, solins et noquets en zinc, cuivre ou plomb. Soudure à l'étain et pliage sur mesure.</p>
+        <a href="#devis">Demander une étude <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <h3>Bardage</h3>
+        <p>Habillage en bois résineux (douglas/pin) à fil droit, forte teneur en résine, adapté aux usages en classe d'emploi 3.</p>
+        <a href="#devis">Demander une étude <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Déroulement</div>
+      <h2>De l'étude à la pose, en quatre étapes</h2>
+      <p>Un parcours transparent, du premier contact jusqu'à la réception de votre chantier.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal"><div class="tl-dot">01</div><h4>Étude &amp; devis</h4><p>Visite sur site, relevé des besoins et devis détaillé gratuit, adapté à votre budget et à l'ouvrage.</p></div>
+      <div class="tl-item reveal"><div class="tl-dot">02</div><h4>Conception</h4><p>Choix des essences et finitions (brut, raboté, chaulé), plans d'assemblage et validation technique.</p></div>
+      <div class="tl-item reveal"><div class="tl-dot">03</div><h4>Taille &amp; fabrication</h4><p>Taille traditionnelle en atelier : tenon-mortise, mi-bois, embrèvement, selon les règles du compagnonnage.</p></div>
+      <div class="tl-item reveal"><div class="tl-dot">04</div><h4>Pose &amp; réception</h4><p>Montage sur chantier, contrôle d'étanchéité et finitions, réception en votre présence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REALISATIONS ============ -->
+<section id="realisations">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Nos réalisations en Périgord</h2>
+      <p>Charpentes, toitures en ardoise, ouvrages de zinguerie et bardages livrés à travers la Dordogne.</p>
+    </div>
+    <div class="gallery reveal">
+      <div class="g-item g1"><span>Charpente traditionnelle chêne</span></div>
+      <div class="g-item g2"><span>Couverture ardoise naturelle</span></div>
+      <div class="g-item g3"><span>Bardage bois douglas</span></div>
+      <div class="g-item g4"><span>Zinguerie sur mesure</span></div>
+      <div class="g-item g5"><span>Rénovation de toiture</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALEURS ============ -->
+<section style="background:var(--parchment-deep);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Nos valeurs</div>
+      <h2>Ce qui guide chaque chantier</h2>
+    </div>
+    <div class="valeurs">
+      <div class="valeur-card reveal"><div class="vnum">Savoir-faire</div><h4>Technique ancestrale</h4><p>Les assemblages bois traditionnels exigent précision et patience — c'est notre métier depuis 2006.</p></div>
+      <div class="valeur-card reveal"><div class="vnum">Transparence</div><h4>Devis détaillé et gratuit</h4><p>Chaque étude tient compte de votre budget, de l'ouvrage et des essences disponibles.</p></div>
+      <div class="valeur-card reveal"><div class="vnum">Proximité</div><h4>Ancrage périgourdin</h4><p>Basés à Montignac-Lascaux, nous intervenons dans toute la Dordogne avec la même exigence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section class="avis" id="avis">
+  <div class="wrap">
+    <div class="avis-grid">
+      <div class="avis-score reveal">
+        <div class="eyebrow">Avis clients</div>
+        <b>5 / 5</b>
+        <div class="stars">★★★★★</div>
+        <span>Note moyenne sur Google &amp; PagesJaunes</span>
+      </div>
+      <div class="testi-row">
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>Charpente posée dans les délais, finitions soignées. L'équipe explique chaque choix d'essence et de technique.</p>
+          <div class="who">Client particulier — Montignac</div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>Intervention rapide pour une reprise de zinguerie. Travail propre, soudures impeccables, conseils clairs sur l'entretien.</p>
+          <div class="who">Client particulier — Sarlat</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEVIS / CONTACT FORM ============ -->
+<section id="devis">
+  <div class="wrap">
+    <div class="devis-grid">
+      <div class="devis-side reveal">
+        <div class="eyebrow">Étude personnalisée</div>
+        <h2>Parlons de votre projet</h2>
+        <p style="margin-top:16px;color:var(--ink-soft);opacity:0.82;">Charpente, couverture, zinguerie ou bardage : décrivez votre ouvrage, nous revenons vers vous avec un devis détaillé et gratuit.</p>
+        <div class="badge-row">
+          <div class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Devis gratuit</div>
+          <div class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Réponse en 48h</div>
+          <div class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Sans engagement</div>
+        </div>
+      </div>
+      <form class="form-card reveal" onsubmit="event.preventDefault(); this.querySelector('.form-success').style.display='block'; this.querySelector('.form-fields').style.display='none';">
+        <div class="form-fields">
+          <div class="form-grid">
+            <div><label>Nom complet</label><input type="text" required placeholder="Jean Dupont"></div>
+            <div><label>Téléphone</label><input type="tel" required placeholder="06 00 00 00 00"></div>
+            <div class="full"><label>Email</label><input type="email" required placeholder="vous@exemple.fr"></div>
+            <div class="full"><label>Type de projet</label>
+              <select>
+                <option>Charpente</option>
+                <option>Couverture</option>
+                <option>Zinguerie</option>
+                <option>Bardage</option>
+                <option>Autre / je ne sais pas</option>
+              </select>
+            </div>
+            <div class="full"><label>Décrivez votre projet</label><textarea rows="4" placeholder="Surface, type de bâti, échéance souhaitée…"></textarea></div>
+          </div>
+          <div class="form-foot">
+            <span style="font-size:0.78rem;color:var(--ink-soft);opacity:0.7;">Vos données ne sont utilisées que pour vous recontacter.</span>
+            <button type="submit" class="btn btn-copper">Envoyer ma demande</button>
+          </div>
+        </div>
+        <div class="form-success" style="display:none;text-align:center;padding:30px 0;">
+          <h3 style="margin-bottom:10px;">Demande envoyée ✓</h3>
+          <p style="color:var(--ink-soft);">Merci, nous revenons vers vous sous 48h ouvrées.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section style="background:var(--parchment-deep);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Questions fréquentes</div>
+      <h2>Tout savoir avant de démarrer</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-q">Quelles essences de bois utilisez-vous pour la charpente ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Selon le budget et le type d'ouvrage : chêne, douglas, épicéa, lamellé-collé ou contre-collé, avec des finitions brutes, rabotées ou chaulées.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Intervenez-vous uniquement sur la charpente ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Non : nous réalisons aussi la couverture en ardoise naturelle, la zinguerie (chenaux, gouttières, abergements) et le bardage bois.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Le devis est-il vraiment gratuit ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Oui, chaque étude et chaque devis sont gratuits et sans engagement, après visite ou échange détaillé sur votre projet.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Dans quelle zone intervenez-vous ?<span class="plus"></span></div>
+        <div class="faq-a"><p>Nous sommes basés à Montignac-Lascaux et intervenons dans toute la Dordogne et le Périgord.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT BAND ============ -->
+<section class="contact-band" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="eyebrow">Nous trouver</div>
+        <h2>Votre charpentier en Périgord</h2>
+        <div class="info-rows">
+          <div class="info-row">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-7.4 7-12a7 7 0 10-14 0c0 4.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div><b>8 avenue de la Gare</b><span>24290 Montignac-Lascaux, Dordogne</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=8+avenue+de+la+Gare+24290+Montignac-Lascaux" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:0.8rem;font-weight:700;color:var(--oak-light);">
+                Voir l'itinéraire <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.95.36 1.88.69 2.77a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.31-1.27a2 2 0 012.11-.45c.89.33 1.82.56 2.77.69A2 2 0 0122 16.92z"/></svg>
+            <div><b>06 18 44 32 20</b><span>Du lundi au vendredi, 8h–19h</span></div>
+          </div>
+          <div class="info-row">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+            <div><b>sarlctp24@outlook.fr</b><span>Réponse sous 48h ouvrées</span></div>
+          </div>
+        </div>
+        <a href="#devis" class="btn btn-copper" style="margin-top:30px;">Demander un devis gratuit</a>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&query=8+avenue+de+la+Gare+24290+Montignac-Lascaux" target="_blank" rel="noopener" class="map-card reveal" aria-label="Ouvrir la localisation de SARL CTP dans Google Maps">
+        <div class="map-fake">
+          <div class="map-pin"></div>
+          <div class="pin-label">SARL CTP — Montignac-Lascaux</div>
+          <div class="map-cta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            Itinéraire sur Google Maps
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <div>
+        <h2>Un projet de charpente ou de toiture ?</h2>
+        <p>Étude et devis gratuits, sans engagement — réponse sous 48h.</p>
+      </div>
+      <div style="display:flex;gap:14px;justify-content:flex-end;flex-wrap:wrap;">
+        <a href="#devis" class="btn" style="background:#fff;color:var(--copper-dark);">Demander un devis</a>
+        <a href="tel:0618443220" class="btn btn-outline">06 18 44 32 20</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="flogo">
+          <svg viewBox="0 0 48 48" fill="none" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 4 L44 16 L44 44 L4 44 L4 16 Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M4 16 H44" stroke="currentColor" stroke-width="2.4"/>
+          </svg>
+          SARL CTP
+        </div>
+        <p style="font-size:0.88rem;max-width:280px;opacity:0.75;">Construction Traditionnelle Périgourdine. Charpente, couverture, zinguerie et bardage en Dordogne depuis 2006.</p>
+      </div>
+      <div>
+        <h5>Métiers</h5>
+        <ul>
+          <li><a href="#services">Charpente</a></li>
+          <li><a href="#services">Couverture</a></li>
+          <li><a href="#services">Zinguerie</a></li>
+          <li><a href="#services">Bardage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Entreprise</h5>
+        <ul>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#devis">Devis gratuit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Coordonnées</h5>
+        <ul>
+          <li>8 avenue de la Gare</li>
+          <li>24290 Montignac-Lascaux</li>
+          <li><a href="tel:0618443220">06 18 44 32 20</a></li>
+          <li><a href="mailto:sarlctp24@outlook.fr">sarlctp24@outlook.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SARL CTP — SIRET 801 617 341 00012</span>
+      <span>Construction Traditionnelle Périgourdine — Montignac-Lascaux, Dordogne</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// header scroll state
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', ()=>{
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// mobile drawer
+const burger = document.getElementById('burgerBtn');
+const drawer = document.getElementById('drawer');
+const scrim = document.getElementById('scrim');
+function closeDrawer(){drawer.classList.remove('open');scrim.classList.remove('show');}
+burger.addEventListener('click', ()=>{drawer.classList.add('open');scrim.classList.add('show');});
+scrim.addEventListener('click', closeDrawer);
+drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click', closeDrawer));
+
+// reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:0.15});
+reveals.forEach(el=>io.observe(el));
+
+// faq accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', ()=>{
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o=>{o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;});
+    if(!isOpen){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight+'px'; }
+  });
+});
+</script>
+</body>
+</html>
